@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "login": "b9911",
-  "observedAt": "2026-11-29T07:18:39.625Z",
+  "observedAt": "2026-11-30T08:08:44.203Z",
   "refreshHours": 6,
   "window": {
-    "since": "2026-10-31T00:00:00.000Z",
-    "until": "2026-11-29T07:18:39.625Z",
+    "since": "2026-11-01T00:00:00.000Z",
+    "until": "2026-11-30T08:08:44.203Z",
     "timezone": "UTC"
   },
   "scope": "Owned public repositories including forks; unique default-branch commits by all authors. Language bytes describe repositories, not skill or authorship. Public events are a limited activity feed, not visitor analytics.",
@@ -14,7 +14,7 @@
     "forks": 0,
     "stars": 0,
     "openIssuesAndPullRequests": 0,
-    "uniqueCommits30d": 36
+    "uniqueCommits30d": 37
   },
   "repositories": [
     {
@@ -39,10 +39,6 @@
     "Makefile": 109
   },
   "daily": [
-    {
-      "day": "2026-10-31",
-      "commits": 0
-    },
     {
       "day": "2026-11-01",
       "commits": 1
@@ -157,6 +153,10 @@
     },
     {
       "day": "2026-11-29",
+      "commits": 1
+    },
+    {
+      "day": "2026-11-30",
       "commits": 0
     }
   ],
@@ -173,9 +173,9 @@
   "sources": [
     "https://api.github.com/users/b9911/repos?type=owner&sort=full_name&per_page=100&page=1",
     "https://api.github.com/repos/b9911/b9911/languages",
-    "https://api.github.com/repos/b9911/b9911/commits?sha=main&since=2026-10-31T00:00:00.000Z&until=2026-11-29T07:18:39.625Z&per_page=100&page=1",
+    "https://api.github.com/repos/b9911/b9911/commits?sha=main&since=2026-11-01T00:00:00.000Z&until=2026-11-30T08:08:44.203Z&per_page=100&page=1",
     "https://api.github.com/repos/b9911/csv-workbench/languages",
-    "https://api.github.com/repos/b9911/csv-workbench/commits?sha=main&since=2026-10-31T00:00:00.000Z&until=2026-11-29T07:18:39.625Z&per_page=100&page=1",
+    "https://api.github.com/repos/b9911/csv-workbench/commits?sha=main&since=2026-11-01T00:00:00.000Z&until=2026-11-30T08:08:44.203Z&per_page=100&page=1",
     "https://api.github.com/users/b9911/events/public?per_page=100&page=1"
   ],
   "automation": {
