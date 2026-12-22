@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "login": "b9911",
-  "observedAt": "2026-12-21T05:28:13.373Z",
+  "observedAt": "2026-12-22T00:28:33.086Z",
   "refreshHours": 6,
   "window": {
-    "since": "2026-11-22T00:00:00.000Z",
-    "until": "2026-12-21T05:28:13.373Z",
+    "since": "2026-11-23T00:00:00.000Z",
+    "until": "2026-12-22T00:28:33.086Z",
     "timezone": "UTC"
   },
   "scope": "Owned public repositories including forks; unique default-branch commits by all authors. Language bytes describe repositories, not skill or authorship. Public events are a limited activity feed, not visitor analytics.",
@@ -39,10 +39,6 @@
     "Makefile": 421
   },
   "daily": [
-    {
-      "day": "2026-11-22",
-      "commits": 1
-    },
     {
       "day": "2026-11-23",
       "commits": 1
@@ -157,6 +153,10 @@
     },
     {
       "day": "2026-12-21",
+      "commits": 1
+    },
+    {
+      "day": "2026-12-22",
       "commits": 0
     }
   ],
@@ -172,9 +172,9 @@
   "sources": [
     "https://api.github.com/users/b9911/repos?type=owner&sort=full_name&per_page=100&page=1",
     "https://api.github.com/repos/b9911/b9911/languages",
-    "https://api.github.com/repos/b9911/b9911/commits?sha=main&since=2026-11-22T00:00:00.000Z&until=2026-12-21T05:28:13.373Z&per_page=100&page=1",
+    "https://api.github.com/repos/b9911/b9911/commits?sha=main&since=2026-11-23T00:00:00.000Z&until=2026-12-22T00:28:33.086Z&per_page=100&page=1",
     "https://api.github.com/repos/b9911/csv-workbench/languages",
-    "https://api.github.com/repos/b9911/csv-workbench/commits?sha=main&since=2026-11-22T00:00:00.000Z&until=2026-12-21T05:28:13.373Z&per_page=100&page=1",
+    "https://api.github.com/repos/b9911/csv-workbench/commits?sha=main&since=2026-11-23T00:00:00.000Z&until=2026-12-22T00:28:33.086Z&per_page=100&page=1",
     "https://api.github.com/users/b9911/events/public?per_page=100&page=1"
   ],
   "automation": {
